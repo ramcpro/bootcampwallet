@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+  <link rel="stylesheet" href="styles.css">
+  <title>Wallet</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1>My Wallet</h1>
+    <div class="row">
+      <div class="col-md-6">
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount">
+        <button id="depositBtn" class="btn btn-primary">Deposito</button>
+        <button id="withdrawBtn" class="btn btn-primary">Retirar</button>
+      </div>
+      <div class="col-md-6">
+        <h2>Balance:</h2>
+        <p id="balance">0</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

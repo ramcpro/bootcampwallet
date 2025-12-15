@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Principal - Billetera Digital</title>
+  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .container {
+      max-width: 600px;
+      margin-top: 50px;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      background-color: #ffffff;
+    }
+
+    .balance-card {
+      background-color: #007bff;
+      color: white;
+      padding: 20px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .btn-lg {
+      margin: 10px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container" id="menuContainer">
+    <h1 class="text-center mb-4">🏠 Menú Principal</h1>
+
+    <div class="balance-card">
+      <h5>Saldo Actual:</h5>
+      <h2 class="display-4">$<span id="currentBalance">0.00</span></h2>
+    </div>
+
+    <div class="list-group">
+      <button id="depositBtn" class="btn btn-lg btn-success btn-block">
+        <span class="float-left">➕</span> Depositar
+      </button>
+      <button id="sendMoneyBtn" class="btn btn-lg btn-warning btn-block">
+        <span class="float-left">💸</span> Enviar Dinero
+      </button>
+      <button id="transactionsBtn" class="btn btn-lg btn-info btn-block">
+        <span class="float-left">📜</span> Últimos Movimientos
+      </button>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>

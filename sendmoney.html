@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enviar Dinero - Billetera Digital</title>
+  
+  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .container {
+      max-width: 600px;
+      margin-top: 50px;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      background-color: #ffffff;
+    }
+
+    #contactList .list-group-item.active {
+      background-color: #ffe0b2;
+      border-color: #ff9800;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container" id="sendMoneyContainer">
+    <h1 class="text-center mb-4">💸 Enviar Dinero</h1>
+    
+    <div id="alert-container">
+      </div>
+
+    <form id="searchContactForm" class="form-inline mb-4">
+      <input type="text" id="contactSearch" class="form-control mr-2 flex-grow-1" placeholder="Buscar por Nombre o Alias">
+      <button type="submit" class="btn btn-secondary">Buscar</button>
+    </form>
+
+    <h5 class="mb-3">Seleccionar Contacto:</h5>
+    <ul id="contactList" class="list-group mb-4">
+      </ul>
+
+    <button id="addContactBtn" class="btn btn-outline-primary btn-sm mb-3">
+      ➕ Agregar nuevo contacto
+    </button>
+    <div id="newContactFormContainer" style="display: none;" class="p-3 border rounded mb-4 bg-light">
+      <h6>Nuevo Contacto</h6>
+      <div id="newContactAlert"></div>
+      <form id="newContactForm">
+        <div class="form-group">
+          <label for="newContactName">Nombre Completo:</label>
+          <input type="text" id="newContactName" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="newContactAlias">Alias (Ej: alias.billetera):</label>
+          <input type="text" id="newContactAlias" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="newContactCBU">CBU/CVU (22 dígitos):</label>
+          <input type="text" id="newContactCBU" class="form-control" maxlength="22" required>
+        </div>
+        <button type="submit" class="btn btn-success btn-sm">Guardar Contacto</button>
+        <button type="button" id="cancelNewContactBtn" class="btn btn-light btn-sm ml-2">Cancelar</button>
+      </form>
+    </div>
+
+    <form id="sendMoneyForm" style="display: none;">
+      <h5 class="mt-4">Monto a Enviar:</h5>
+      <div class="form-group">
+        <input type="number" id="sendAmount" class="form-control" step="0.01" min="0.01" required placeholder="Monto">
+      </div>
+      <button type="submit" class="btn btn-warning btn-block">Enviar Dinero</button>
+    </form>
+
+    <a href="menu.html" class="btn btn-link mt-3 d-block text-center">Volver al Menú</a>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+
+</html>
